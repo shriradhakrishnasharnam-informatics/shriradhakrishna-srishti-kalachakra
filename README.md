@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
+</p>
+
 # Srishti Kalachakra
 ### (Srishti Kalachakra — Creation, Wheel of Time - The Cosmos Explorer)
 **An interactive cosmology toolkit — calculators, simulations, and visualizations for exploring the universe, right in your browser.**
