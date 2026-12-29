@@ -28,7 +28,7 @@ with st.sidebar:
     st.subheader("NASA API Key")
 
     if env_key:
-        st.success("Jai Shri Radha Krishna!")
+        st.success("Jai Shriradhakrishna!")
     else:
         st.info("Using the shared NASA demo key (rate-limited). Add a key to your .env file for higher limits.")
 
