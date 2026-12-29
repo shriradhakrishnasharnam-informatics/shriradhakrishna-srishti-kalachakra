@@ -11,7 +11,11 @@ from astropy.cosmology import Planck18
 import astropy.units as u
 
 # --- Page setup ---
-st.set_page_config(page_title="Srishti Kalachakra", layout="centered")
+st.set_page_config(
+    page_title="Shriradhakrishna Srishti Kalachakra",
+    page_icon="./assets/icons/shriradhakrishna-srishti-kalachakra-icon.svg",
+    layout="centered",
+)
 
 st.title("Srishti Kalachakra")
 st.caption("An interactive cosmology toolkit")
